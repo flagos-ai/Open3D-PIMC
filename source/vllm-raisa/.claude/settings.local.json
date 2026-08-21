@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./r.sh)",
+      "Bash(python -c \"import torch; print\\('torch', torch.__version__\\); print\\('cuda', torch.version.cuda\\); print\\('libdir', torch.__file__\\)\")",
+      "Bash(pip show *)",
+      "Read(//usr/local/lib/python3.10/dist-packages/torch/lib/**)",
+      "Bash(nm -D --defined-only /usr/local/lib/python3.10/dist-packages/torch/lib/libtorch_cpu.so)",
+      "Bash(readelf -d /usr/local/lib/python3.10/dist-packages/torch_raisa/libtorch_raisa.so)",
+      "Bash(nm -D --undefined-only /usr/local/lib/python3.10/dist-packages/torch_raisa/libtorch_raisa.so)",
+      "Read(//usr/local/lib/python3.10/dist-packages/**)",
+      "Read(//usr/local/lib/python3.10/dist-packages/torch/**)",
+      "Read(//opt/**)",
+      "Bash(pip list *)",
+      "Bash(pip --version)",
+      "Bash(pip3 --version)",
+      "Bash(curl -sI -m 10 https://mirrors.cloud.tencent.com/pypi/simple/)",
+      "Bash(pip install *)",
+      "Bash(ps -o pid,ppid,etime,time,stat,cmd -p 72105)",
+      "Bash(pstree -ap 72104)",
+      "Bash(ps --ppid 72105 -o pid,etime,time,stat,cmd)",
+      "Bash(nvidia-smi --query-gpu=index,utilization.gpu,memory.used,memory.total --format=csv)",
+      "Bash(awk '{print \"state=\"$3, \"utime=\"$14, \"stime=\"$15}')",
+      "Read(//dev/pts/**)",
+      "Bash(ps -o pid,tty,stat,etime,cmd -t pts/2)",
+      "Bash(awk '$2==72105 {print $6, $7, $8, $9, $10, $11}')",
+      "Bash(sort -k2 -rn)",
+      "Bash(python3 *)",
+      "Bash(ps -p 72105 -o pid,stat,etime,time,cmd)",
+      "Bash(dmesg)"
+    ]
+  }
+}

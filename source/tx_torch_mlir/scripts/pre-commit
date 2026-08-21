@@ -1,0 +1,34 @@
+#!/bin/bash
+
+# 优先使用后端预编译 LLVM 自带的 clang-format
+TX81_BACKEND=$(cd "$(dirname "$(readlink -f "${BASH_SOURCE[0]}")")/../../.." && pwd)
+CLANG_FORMAT="${TX81_BACKEND}/compiler/mlir_hlo/tx8be-mlir/3rd_party/llvm_build/build/bin/clang-format"
+
+if [ ! -x "$CLANG_FORMAT" ]; then
+    if command -v clang-format > /dev/null 2>&1; then
+        CLANG_FORMAT="clang-format"
+    else
+        echo "❌ 未找到 clang-format"
+        echo "   请安装 clang-format 或确保后端预编译 LLVM 存在"
+        echo "   后端路径: ${TX81_BACKEND}/compiler/mlir_hlo/tx8be-mlir/"
+        exit 1
+    fi
+fi
+
+changed_files=$(git diff --cached --name-only --diff-filter=ACM -- "*.h" "*.cpp" "*.c" "*.cc" "*.cxx" "*.hpp")
+
+if [ -z "$changed_files" ]; then
+    exit 0
+fi
+
+echo "🔧 clang-format 正在格式化已暂存的文件（${CLANG_FORMAT}）..."
+
+while IFS= read -r file; do
+    if [ -f "$file" ]; then
+        ${CLANG_FORMAT} -i -style=file "$file"
+        git add "$file"
+        echo "   ✅ 已格式化: $file"
+    fi
+done <<< "$changed_files"
+
+echo "🎉 clang-format 格式化完成！"

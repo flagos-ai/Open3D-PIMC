@@ -1,0 +1,5 @@
+torch == 2.10.0+cpu
+transformers == 4.55.0
+pybind11 == 2.11.1
+nanobind == 2.8.0
+ml_dtypes == 0.5.3

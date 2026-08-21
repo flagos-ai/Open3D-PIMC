@@ -1,0 +1,23 @@
+# 本地 pre-commit 检查
+# 格式化规则：只在 git commit 时格式化已暂存（即将提交）的文件
+#   C++ → clang-format（LLVM 风格）
+#   Python → black（PEP 8）
+#
+# 安装：bash scripts/setup-hooks.sh
+# 跳过检查：git commit --no-verify
+
+repos:
+  - repo: local
+    hooks:
+      - id: check-merge-conflict
+        name: check-merge-conflict
+        entry: bash -c '! grep -rn "^<<<<<<< \|^>>>>>>> " "$@"' _
+        language: system
+        types: [text]
+        exclude: ^(externals/|build/)
+
+      - id: format-staged
+        name: format staged files
+        entry: bash scripts/format-staged.sh
+        language: system
+        always_run: true

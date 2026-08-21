@@ -1,0 +1,5 @@
+numpy
+packaging
+
+[onnx]
+onnx>=1.15.0

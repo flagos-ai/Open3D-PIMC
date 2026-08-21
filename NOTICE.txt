@@ -1,0 +1,185 @@
+Raisa
+Copyright (c) 2026 TsingMicro Technologies Co., Ltd. All rights reserved.
+
+This product includes software developed at
+TsingMicro Technologies Co., Ltd.
+
+======================================================================
+
+- The works of other projects included in this project.
+
+This project includes works from the LLVM Project.
+
+LLVM Project
+Copyright (c) 2003-2019 University of Illinois at Urbana-Champaign.
+Copyright (c) LLVM Project contributors.
+
+This product is published at
+https://github.com/llvm/llvm-project
+
+------------------------------------------
+
+This project includes works from the torch-mlir project.
+
+torch-mlir
+Copyright (c) The torch-mlir contributors.
+
+This product is published at
+https://github.com/llvm/torch-mlir
+
+------------------------------------------
+
+This project includes works from the vLLM project.
+
+vLLM
+Copyright 2023 The vLLM team.
+Copyright 2025 The vLLM team.
+Copyright contributors to the vLLM project
+
+This product is published at
+https://github.com/vllm-project/vllm
+
+------------------------------------------
+
+This project includes works from the Hugging Face Transformers project.
+
+Hugging Face Transformers
+Copyright 2025 The HuggingFace Inc. team.
+
+This product is published at
+https://github.com/huggingface/transformers
+
+------------------------------------------
+
+This project includes works from the EleutherAI project.
+
+EleutherAI
+Copyright 2022 EleutherAI and the HuggingFace Inc. team. All rights reserved.
+
+This product is published at
+https://github.com/EleutherAI
+
+------------------------------------------
+
+This project includes works from the Qwen project.
+
+Qwen
+Copyright 2024 The Qwen team.
+Copyright 2025 The Qwen Team.
+Copyright 2025 The Qwen Team and The HuggingFace Inc. team. All rights reserved.
+Copyright 2025 The Qwen team, Alibaba Group and the HuggingFace Inc. team. All rights reserved.
+
+This product is published at
+https://github.com/QwenLM/Qwen
+
+------------------------------------------
+
+This project includes works from the DeepSeek project.
+
+DeepSeek
+Copyright 2024 DeepSeek-AI and the HuggingFace Inc. team.
+
+This product is published at
+https://github.com/deepseek-ai
+
+------------------------------------------
+
+This project includes works from the Baichuan project.
+
+Baichuan
+Copyright (c) Baichuan Intelligent Technology.
+
+This product is published at
+https://github.com/baichuan-inc
+
+------------------------------------------
+
+This project includes works from the Bailing project.
+
+Bailing
+Copyright 2025 Antgroup and The HuggingFace Inc. team. All rights reserved.
+
+This product is published at
+https://github.com/inclusionAI
+
+------------------------------------------
+
+This project includes works from the InternLM project.
+
+InternLM
+Copyright (c) InternLM team.
+
+This product is published at
+https://github.com/InternLM
+
+------------------------------------------
+
+This project includes works from Meta Platforms, Inc.
+
+Meta Platforms
+Copyright (c) Meta Platforms, Inc. and affiliates.
+
+This product is published at
+https://github.com/facebookresearch
+
+------------------------------------------
+
+This project includes works from Advanced Micro Devices, Inc.
+
+AMD
+Copyright 2023 Advanced Micro Devices, Inc
+
+This product is published at
+https://github.com/AMD
+
+------------------------------------------
+
+This project includes works from Microsoft Corporation.
+
+Microsoft
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+------------------------------------------
+
+This project includes works from Unicode, Inc.
+
+Unicode
+Copyright © 1991-2022 Unicode, Inc. All rights reserved.
+
+This product is published at
+https://www.unicode.org
+
+------------------------------------------
+
+This project includes works from the following individual authors
+and their respective projects:
+
+xxHash
+Copyright (C) 2012-2023, Yann Collet
+This product is published at
+https://github.com/Cyan4973/xxHash
+
+BLAKE3
+Copyright 2019 Jack O'Connor and Samuel Neves
+This product is published at
+https://github.com/BLAKE3-team/BLAKE3
+
+rpmalloc
+Copyright (c) 2017 Mattias Jansson
+This product is published at
+https://github.com/mjansson/rpmalloc
+
+Henry Spencer regular expression library
+Copyright (c) 1992, 1993, 1994 Henry Spencer.
+
+strlcpy (OpenBSD)
+Copyright (c) 1998 Todd C. Miller <Todd.Miller@courtesan.com>
+
+MD5 implementation
+Copyright (c) 2001 Alexander Peslyak and it is hereby released to the
+public domain.
+
+PyYAML test components
+Copyright (c) 2006 Kirill Simonov
+This product is published at
+https://github.com/yaml/pyyaml

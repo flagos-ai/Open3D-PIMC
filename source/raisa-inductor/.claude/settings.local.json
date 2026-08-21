@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//login_home/yinle/dev/project/graph/**)",
+      "Read(//login_home/yinle/dev/project/graph/20260819_release/**)"
+    ]
+  }
+}

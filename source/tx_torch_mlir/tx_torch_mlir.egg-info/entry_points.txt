@@ -1,0 +1,2 @@
+[console_scripts]
+torch-mlir-opt = torch_mlir.tools.opt.__main__:main

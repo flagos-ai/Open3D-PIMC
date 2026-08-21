@@ -1,0 +1,12 @@
+build
+.vscode
+*.swp
+__pycache__
+test_*/
+!test_op
+.claude
+CLAUDE.md
+.omc
+dumps*
+doc
+mlir*

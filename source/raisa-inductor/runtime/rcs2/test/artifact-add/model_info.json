@@ -1,0 +1,61 @@
+{
+   "dev_id" : 0,
+   "die_num" : 4,
+   "kernel_param" : {
+      "elf_file" : "kernel.so",
+      "gmem_imm_size" : 64,
+      "golden_file" : [ "data/out0_ref.bin" ],
+      "input_file" : [ "data/in0.bin", "data/in1.bin" ],
+      "input_num" : 2,
+      "input_size" : [ 64, 64 ],
+      "input_tensor" : [
+         {
+            "dim" : 2,
+            "dtype" : 2,
+            "dtype_" : "fp16",
+            "layout" : 0,
+            "layout_" : "Tenosr",
+            "shape" : [ 2, 4 ],
+            "space" : 3,
+            "space_" : "gmem"
+         },
+         {
+            "dim" : 2,
+            "dtype" : 2,
+            "dtype_" : "fp16",
+            "layout" : 0,
+            "layout_" : "Tenosr",
+            "shape" : [ 2, 4 ],
+            "space" : 3,
+            "space_" : "gmem"
+         }
+      ],
+      "kernel_name" : "simd_main_kernel",
+      "l1_imm_size" : 192,
+      "l1_limit_const_size" : 137438953472,
+      "l1_limit_imm_size" : 134217728,
+      "output_file" : [ "data/out0.bin" ],
+      "output_num" : 1,
+      "output_size" : [ 64 ],
+      "output_tensor" : [
+         {
+            "dim" : 2,
+            "dtype" : 2,
+            "dtype_" : "fp16",
+            "layout" : 0,
+            "layout_" : "Tenosr",
+            "shape" : [ 2, 4 ],
+            "space" : 3,
+            "space_" : "gmem"
+         }
+      ],
+      "param_file" : [ "chip0/agent/data/param.bin" ],
+      "param_hash" : [ 23205 ],
+      "param_l1_size" : [ 0 ],
+      "param_num" : 1,
+      "param_size" : [ 0 ]
+   },
+   "task_type" : "simd",
+   "tile_num" : 32,
+   "tile_per_die" : 8
+}
