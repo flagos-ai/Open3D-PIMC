@@ -1,0 +1,11 @@
+NOTICE.txt
+README.md
+pyproject.toml
+setup.py
+tx_torch_mlir.egg-info/PKG-INFO
+tx_torch_mlir.egg-info/SOURCES.txt
+tx_torch_mlir.egg-info/dependency_links.txt
+tx_torch_mlir.egg-info/entry_points.txt
+tx_torch_mlir.egg-info/not-zip-safe
+tx_torch_mlir.egg-info/requires.txt
+tx_torch_mlir.egg-info/top_level.txt

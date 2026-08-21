@@ -1,0 +1,9 @@
+
+#ifndef TORCHMLIR_DIALECT_TORCHCONVERSION_IR_TORCHDIALECT_H
+#define TORCHMLIR_DIALECT_TORCHCONVERSION_IR_TORCHDIALECT_H
+
+#include "mlir/IR/Dialect.h"
+
+#include "torch-mlir/Dialect/TorchConversion/IR/TorchConversionDialect.h.inc"
+
+#endif // TORCHMLIR_DIALECT_TORCHCONVERSION_IR_TORCHDIALECT_H

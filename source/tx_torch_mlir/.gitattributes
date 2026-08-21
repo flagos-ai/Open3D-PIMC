@@ -1,0 +1,2 @@
+# 代码格式化由 pre-commit hook 在 git commit 时自动完成
+# 不再使用 git clean filter 方式（git add 时格式化会导致工作区与暂存区不一致）
